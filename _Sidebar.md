@@ -6,4 +6,5 @@
 * [モデル検査のイメージ](https://github.com/nichiyoubi/model_checking_exercise/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E6%A4%9C%E6%9F%BB%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8)
 * [機械学習のイメージ](https://github.com/nichiyoubi/model_checking_exercise/wiki/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8)
 * [演習教材開発ハッカソン](https://github.com/nichiyoubi/model_checking_exercise/wiki/%E6%BC%94%E7%BF%92%E6%95%99%E6%9D%90%E9%96%8B%E7%99%BA%E3%83%8F%E3%83%83%E3%82%AB%E3%82%BD%E3%83%B3)
+* [Hackathon参加者名簿](https://github.com/nichiyoubi/model_checking_exercise/wiki/Hackathon%E5%8F%82%E5%8A%A0%E8%80%85%E5%90%8D%E7%B0%BF)
 * [リンク集](https://github.com/nichiyoubi/model_checking_exercise/wiki/%E3%83%AA%E3%83%B3%E3%82%AF%E9%9B%86)
